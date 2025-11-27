@@ -1,1 +1,27 @@
 /* Start coding here */
+body {
+    margin: 0;
+}
+.container {
+  padding: 16px;
+  background-color: black;
+  border: 16px solid lightgrey;
+}
+.container .box {
+    border: 24px solid crimson;
+
+}
+.container .box .boxinbox {
+    background-color: khaki;
+    padding: 24px;
+    height: 25vh;
+    }
+.container .box .Techup {
+    font-size: 72px;
+    font-weight: bold;
+    color: black;
+    margin: 30px;
+    text-align: center;
+}
+
+
