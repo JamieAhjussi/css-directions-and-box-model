@@ -1,1 +1,23 @@
-/* Start coding here */
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+section {
+  border: 16px solid lightgray;
+}
+
+.container1 {
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+    border: 16px solid black;
+    box-shadow: inset 0 0 0 24px crimson;
+    background-color: lightyellow;
+}
+.text1 {
+  margin-top: 30px;
+  font-size: 72px;
+  
+  
+}
