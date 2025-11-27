@@ -1,1 +1,20 @@
-/* Start coding here */
+
+.container {
+    background-color: darkgray;
+
+}
+
+.content{
+    justify-content: space-between;
+    gap: 50px;
+    flex-direction: column;
+    display: flex; 
+ }
+.chiangmai {
+    border: black solid;
+    background-color: cornflowerblue;
+    width: 600px;}
+.world {
+        border: black solid;
+        background-color: cornflowerblue;
+        width: 600px;}

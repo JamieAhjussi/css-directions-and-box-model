@@ -1,1 +1,24 @@
-/* Start coding here */
+* {
+    box-sizing: border-box;
+ }
+
+
+
+.box1{
+    margin: 20px;
+    border: 16px solid lightgrey;
+  }
+.box2{
+    border: 16px solid black;
+  }
+.box3{
+    border: 24px solid crimson;
+    background-color: #f4e58a;  /* สีเหลืองด้านใน */
+    min-height: 90vh;
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 72px;
+    padding: 30px;
+  }
