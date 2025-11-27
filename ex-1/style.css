@@ -1,1 +1,42 @@
-/* Start coding here */
+
+
+.header {
+    display: flex;
+    width: 100vw;
+    height: 10vh;
+    background: gray;
+    color: lightblue; 
+}
+
+h1 {
+    margin-left: 15px;
+}
+
+.container1 {
+    text-align: left;
+    width: 35vw;
+    border: solid;
+    margin-top: 20px;
+    background: lightgray;
+    
+}
+
+.container2 {
+    text-align: left;
+    width: 35vw;
+    border: solid;
+    margin-top: 20px;
+    background: lightgray;
+}
+
+p {
+    margin-left: 15px;
+}
+
+img {
+    margin-left: 15px;
+}
+
+h2 {
+    margin-left: 15px;
+}
